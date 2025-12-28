@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at bottom, #020111, #0b1d3a);
+  overflow: hidden;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.message {
+  position: absolute;
+  top: 25px;
+  width: 100%;
+  text-align: center;
+  font-size: 20px;
+  text-shadow: 0 0 15px pink;
+  z-index: 2;
+}
+
+.back {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 26px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  font-size: 15px;
+  box-shadow: 0 0 15px rgba(255,120,150,.6);
+  z-index: 2;
+}
+
+/* MARIPOSAS */
+.butterfly {
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  background: radial-gradient(circle, #ffd1dc, #ff5fa2);
+  border-radius: 50%;
+  box-shadow: 0 0 15px rgba(255,120,180,.8);
+  animation: fly 8s linear infinite;
+}
+
+/* LUCIÉRNAGAS */
+.firefly {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: #fff9a6;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(255,255,180,.9);
+  animation: float 4s ease-in-out infinite alternate;
+}
+
+/* ESTRELLAS FUGACES */
+.shooting {
+  position: absolute;
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(90deg, white, transparent);
+  animation: shoot 1.2s linear;
+}
+
+@keyframes fly {
+  from { transform: translateY(100vh); opacity: 0; }
+  to { transform: translateY(-120vh); opacity: 1; }
+}
+
+@keyframes float {
+  from { transform: translateY(0); opacity: .4; }
+  to { transform: translateY(-20px); opacity: 1; }
+}
+
+@keyframes shoot {
+  from { opacity: 1; }
+  to { transform: translate(-300px, 300px); opacity: 0; }
+}
